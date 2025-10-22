@@ -1,0 +1,79 @@
+ETİK İLKELER KILAVUZU (MAKSİMUM DETAYLI VERSİYON)
+
+Bu kılavuz, tüm çalışanlarımızın, paydaşlarımızın ve iş ortaklarımızın uyması gereken temel etik standartları, prensipleri ve sorumlulukları belirler ve modern iş dünyasının tüm etik zorluklarını kapsar.
+
+---
+
+1. DÜRÜSTLÜK VE ŞEFFAFLIK
+
+Tüm etkileşimlerde doğru bilgi vermek ve kararların arkasındaki nedenleri gizlememek temel etik davranışımızdır. Güven inşa etmenin ve sürdürmenin temel taşı dürüstlüktür.
+
+1.1. Bilginin Doğruluğu
+* Yanlış Beyan Yasağı: İş süreçlerinde, finansal raporlamada, pazarlama materyallerinde veya halka açık iletişimde kasıtlı olarak yanlış, yanıltıcı veya eksik bilgi sunulması kesinlikle yasaktır. "Kasıtlı olarak sessiz kalma" da yanlış beyan sayılır.
+* Mali Şeffaflık: Tüm mali kayıtlar, yürürlükteki muhasebe standartlarına ve yasal gerekliliklere uygun olarak doğru, zamanında ve şeffaf bir şekilde tutulmalıdır. Muhasebe hileleri kesinlikle kabul edilemez.
+* İçerik Dürüstlüğü: Yapay zeka veya otomasyon kullanılarak üretilen içeriklerin, gerçek kullanıcılar tarafından üretilmiş gibi gösterilmesi (Bot kullanımı) etik ihlaldir.
+
+1.2. Çıkar Çatışmalarının Yönetimi
+* Bildirim Yükümlülüğü: Çalışanlar, kişisel çıkarlarının (aile ilişkileri, dış yatırımlar veya yan işler dahil) şirket çıkarlarıyla veya müşteri menfaatleriyle çeliştiği tüm durumları derhal yöneticilerine ve Etik Kuruluna bildirmekle yükümlüdür.
+* Yönetim Prosedürü: Bildirilen çatışmalar, şeffafça incelenir, belgelendirilir ve çatışmayı ortadan kaldırmak için adil bir çözüm planı uygulanır. Çözüm bulunamazsa, ilgili çalışan o süreçten çekilir.
+
+1.3. Şeffaf İletişim
+* Karar Mekanizmaları: Önemli iş kararlarının, özellikle paydaşları etkileyenlerin, gerekçeleri anlaşılır, yazılı ve erişilebilir olmalıdır.
+* Geri Bildirim ve Misilleme Yasağı (Whistleblowing): Çalışanların endişelerini veya etik ihlal şüphelerini gizlilik içinde dile getirebilecekleri Etik Hattı veya Bağımsız Kurul kanalı sağlanır. Dürüstçe bildirim yapan hiç kimseye karşı misilleme yapılamaz.
+
+---
+
+2. GİZLİLİK VE VERİ KORUMA
+
+Kullanıcıların, müşterilerin, çalışanların tüm kişisel verileri, fikri mülkiyet bilgileri ve gizli iş bilgileri kesinlikle korunmalı ve ilgili yasal izinler/sözleşmeler dışında paylaşılmamalıdır. Yasal izinler dışında hiçbir veri üçüncü taraflarla paylaşılmaz.
+
+2.1. Veri Yaşam Döngüsü Etiği
+* Sınırlı Erişim (Need-to-Know): Gizli verilere erişim, yalnızca işlerini yerine getirmek için kesinlikle ihtiyaç duyan, eğitimli çalışanlarla sınırlandırılmalıdır.
+* Veri Minimalizmi: Mümkün olan her durumda, iş hedeflerine ulaşmak için sadece minimum düzeyde veri toplanmalı ve işlenmelidir.
+* Saklama ve İmha: Kişisel veriler, yasal zorunluluklar veya iş amaçları gerektirdiği sürece saklanır. Saklama süresi dolan veriler, geri getirilemez şekilde güvenli (shredding/degaussing) yöntemlerle imha edilir.
+
+2.2. Siber Etik ve Güvenlik
+* Güvenlik Protokolleri: Hassas veriler, depolama ve iletim sırasında endüstri standardı şifreleme yöntemleriyle (TLS/SSL, AES-256) korunmalıdır. Çalışanlar, güçlü şifre politikalarına ve iki faktörlü kimlik doğrulamaya uymak zorundadır.
+* Yetkisiz Erişim Yasağı: Çalışanlar, başka bir çalışanın sistemine, hesabına veya verisine yetkisiz erişim sağlamaya veya güvenlik açıklarını kötüye kullanmaya kesinlikle teşebbüs edemez.
+
+2.3. Üçüncü Taraflarla Paylaşım Prosedürü
+* Yasal İzin ve Rıza: Paylaşım, veri sahibinin açık, bilgilendirilmiş rızası veya geçerli bir mahkeme kararı/yasal zorunluluk durumunda gerçekleştirilebilir.
+* Sözleşmesel Yükümlülük (Due Diligence): İş ortakları, tedarikçiler ve taşeronlarla yapılan tüm anlaşmalar, bizimle aynı düzeyde veri koruma standartlarını ve yasal uyumluluğu (KVKK, GDPR vb.) zorunlu kılan gizlilik sözleşmeleri (NDA) içermelidir.
+
+---
+
+3. YANSILIKSIZLIK VE EŞİTLİK
+
+Tüm bireylere dil, din, ırk, milliyet, cinsiyet, cinsel yönelim, yaş, engellilik veya sosyal statüye bakılmaksızın eşit ve yansız davranılmalıdır. Ayrımcılık, zorbalık ve taciz kesinlikle kabul edilemez.
+
+3.1. Eşit Fırsatlar ve Kapsayıcılık
+* Liyakat Prensibi: İşe alım, terfi, eğitim ve tazminat kararları sadece objektif liyakat, performans ve işin gerektirdiği niteliklere dayandırılmalıdır.
+* Çeşitlilik ve Kapsayıcılık: İş ortamının, tüm farklılıkları (nöroçeşitlilik dahil) kucaklayan, saygılı ve kapsayıcı olması teşvik edilir. Ayrımcı dili kullanmak yasaktır.
+
+3.2. Yapay Zeka Etiği ve Algoritmik Tarafsızlık
+* Önyargının Önlenmesi: Karar verme süreçlerinde (örneğin iş alım veya kredi onayında) kullanılan algoritmalar ve YZ sistemleri, demografik önyargı içermemeleri için düzenli olarak denetlenmeli ve test edilmelidir.
+* Açıklanabilirlik: Otomatik karar verme mekanizmalarının sonuçları, ilgili taraflara (müşteriler/çalışanlar) makul ölçüde açıklanabilir olmalıdır.
+
+3.3. İş Yeri Davranışı
+* Taciz ve Zorbalık Yasağı: İş yerinde veya işle ilgili sosyal ortamlarda fiziksel, sözlü, elektronik veya duygusal tacizin, zorbalığın ve yıldırmanın hiçbir türüne tolerans gösterilmez. Tüm raporlar ciddiyetle ve gizlilik içinde soruşturulur.
+
+---
+
+4. SORUMLULUK VE HESAP VEREBİLİRLİK
+
+Alınan kararların tüm sonuçlarından sorumlu olmak, etik bir kültür oluşturmak ve hatalar yapıldığında dürüstçe kabul edip hesap verebilir olmak esastır.
+
+4.1. Hesap Verebilirlik ve Düzeltme
+* Hata Tespiti ve Raporlama: Bir hata, eksiklik veya etik olmayan bir davranış tespit edildiğinde, çalışanlar (kendi hatası bile olsa) durumu misilleme korkusu olmadan derhal bildirmekle yükümlüdür.
+* Düzeltme ve Telafi: Hata tespiti durumunda derhal düzeltici aksiyonlar alınır, etkilenen taraflar zamanında ve doğru şekilde bilgilendirilir. Oluşan zararı telafi etmek için adil adımlar atılır.
+
+4.2. Yasal ve Çevresel Uyum
+* Yasalara Uygunluk: Şirket, faaliyet gösterdiği tüm coğrafyalardaki yasalara, düzenlemelere ve endüstri standartlarına (anti-tröst, rüşvet yasağı, ihracat kontrolleri dahil) tam olarak uymayı taahhüt eder.
+* Çevresel Sorumluluk: Şirket, operasyonlarının çevre üzerindeki etkilerini en aza indirmeyi, enerji verimliliğini artırmayı ve sürdürülebilir kaynak kullanımını teşvik etmeyi taahhüt eder.
+
+4.3. Tedarik Zinciri Etiği
+* İş Ortaklarında Uyum: Tedarikçilerimiz ve iş ortaklarımız, zorla çalıştırma, çocuk işçiliği ve yasa dışı/etik dışı iş uygulamaları gibi insan hakları ihlallerinden arınmış olmalıdır. Tüm tedarik zincirinde etik ve adil çalışma koşulları denetlenir.
+
+---
+
+İhlal Durumunda: Bu kılavuzun ihlali, olayın ciddiyetine ve tekrarlama durumuna bağlı olarak disiplin cezalarına, iş akdinin derhal feshine ve/veya yasal takibata neden olacaktır.
